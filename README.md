@@ -12,8 +12,8 @@ This repository was forked from [Salsa.Debian/gnustep-team]( https://salsa.debia
 
 ## Roadmap/Improvments
 
-To be done:
+Done:
 
-- [ ] Fix erroneus French translation
-- [ ] Add Key Equivalent to `File/Save All` action.
+- [x] Fix erroneus French translation: using UTF-8.
+- [x] Add Key Equivalent to `File/Save All` action: i.e.: 's'.
 

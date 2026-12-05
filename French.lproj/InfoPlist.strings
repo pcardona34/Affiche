@@ -1,0 +1,7 @@
+/* Localized versions of Info.plist keys */
+
+CFBundleName = "Affiche";
+ApplicationDescription = "Un endroit pour conserver vos petites notes";
+CopyrightDescription = "Distribué sous la licence Générale Publique GNU 2.0";
+NSHumanReadableCopyright = "Copyright 2001, 2002 Ludovic Marcotte.";
+

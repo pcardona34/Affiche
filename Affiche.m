@@ -381,7 +381,7 @@ static PreferencesPanelController *preferencesPanelController;
 	keyEquivalent: @""];
   [file addItemWithTitle: _(@"Save All")
 	action: @selector(saveAllNotes:)
-	keyEquivalent: @""];
+	keyEquivalent: @"s"];
   [file addItemWithTitle: _(@"Import Text")
 	action: @selector(importText:)
 	keyEquivalent: @""];

@@ -1,17 +1,16 @@
-
 /** Affiche.m */
 "Info" = "Informations";
 "File" = "Ficher";
-"Edit" = "Édition";
+"Edit" = "Ã‰dition";
 "Note" = "Note";
 "Color" = "Couleur";
-"Windows" = "Fenêtres";
+"Windows" = "FenÃªtres";
 "Print" = "Imprimer";
 "Services" = "Services";
 "Hide" = "Cacher";
 "Quit" = "Quitter";
-"Info Panel..." = "Panneau d'informations	...";
-"Preferences..." = "Préférences...";
+"Info Panel..." = "Ã€ propos...";
+"Preferences..." = "PrÃ©fÃ©rences...";
 "Help..." = "Aide...";
 "New Note" = "Nouvelle note";
 "Close" = "Fermer";
@@ -22,7 +21,7 @@
 "Copy" = "Copier";
 "Paste" = "Coller";
 "Delete" = "Effacer";
-"Select All" = "Tout sélectionner";
+"Select All" = "Tout sÃ©lectionner";
 "Format" = "Format";
 "Note Info" = "Informations sur note";
 "Blue" = "Bleu";
@@ -40,12 +39,12 @@
 /** Note.m */
 
 /** NoteInfoWindow.m */
-"Creation date:" = "Date de création:";
+"Creation date:" = "Date de crÃ©ation:";
 "Modification date:" = "Date de modification:";
 "Title:" = "Titre:";
 "No title" = "Aucun titre";
-"First line of note" = "Première ligne de la note";
-"Custom" = "Définir";
+"First line of note" = "PremiÃ¨re ligne de la note";
+"Custom" = "DÃ©finir";
 
 /** NoteInfoWindowController.m */
 "Note Information" = "Informations sur la note";
@@ -63,7 +62,7 @@
 
 /** PreferencesPanel.m */
 "Font:" = "Fonte:";
-"Set..." = "Définir";
+"Set..." = "DÃ©finir";
 "Color:" = "Couleur:";
 /* "Blue" =  "Blue"; */
 /* "Gray" =  "Gray"; */
@@ -77,7 +76,7 @@
 /* "No title" =  "No title"; */
 /* "First line of note" =  "First line of note"; */
 /* "Custom" =  "Custom"; */
-"Defaults used when creating a new note:" = "Propriétés utilisées lors de la création d'une nouvelle note:";
+"Defaults used when creating a new note:" = "PropriÃ©tÃ©s utilisÃ©es lors de la crÃ©ation d'une nouvelle note:";
 
 /** PreferencesPanelController.m */
-/* "Preferences..." =  "Preferences..."; */
+/* "Preferences..." =  "PrÃ©fÃ©rences..."; */
