@@ -1,0 +1,11 @@
+[Desktop Entry]
+Name=Affiche
+Name[bg]=Програма за бележки (Affiche)
+Comment=Sticky notes application
+Comment[bg]=Програма за лепкави бележки за GNUstep
+Keywords=notes;postit;
+Keywords[bg]=бележки;лепкави;notes;postit;
+Type=Application
+Categories=Utility;
+Icon=/usr/share/GNUstep/Affiche.app/app-icon.png
+Exec=Affiche
